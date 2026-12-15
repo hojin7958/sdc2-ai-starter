@@ -1,0 +1,3 @@
+platformio @ https://github.com/platformio/platformio-core/archive/d8c21353ee2eccae6ecb5a3a95f8e75612e8887a.zip
+pillow==12.3.0
+cryptography==51.0.0

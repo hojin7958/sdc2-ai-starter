@@ -1,0 +1,10 @@
+{
+  "message": "오늘도 좋은 하루",
+  "clock_size": 70,
+  "message_size": 21,
+  "clock_y": 105,
+  "message_y": 173,
+  "background": "#0B1920",
+  "foreground": "#F5FCF9",
+  "accent": "#70E6C4"
+}
